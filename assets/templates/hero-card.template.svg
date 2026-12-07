@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 320" width="900" height="320" role="img" aria-label="Hero card">
+  <defs>
+    <linearGradient id="card" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#070a12"/><stop offset="1" stop-color="#101a38"/></linearGradient>
+    <linearGradient id="edge" x1="0" x2="1"><stop offset="0" stop-color="#FF6B00"/><stop offset="1" stop-color="#00D4FF"/></linearGradient>
+    <radialGradient id="aura" cx="0.78" cy="0.55" r="0.4"><stop offset="0" stop-color="#FF6B00" stop-opacity="0.35"/><stop offset="1" stop-color="#FF6B00" stop-opacity="0"/></radialGradient>
+    <linearGradient id="fadeG" x1="0" x2="1"><stop offset="0" stop-color="#000"/><stop offset="0.35" stop-color="#fff"/><stop offset="1" stop-color="#fff"/></linearGradient>
+    <mask id="fade" maskUnits="userSpaceOnUse" x="540" y="0" width="360" height="320"><rect x="540" y="0" width="360" height="320" fill="url(#fadeG)"/></mask>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <clipPath id="typeclip"><rect x="30" y="52" width="0" height="26"><animate attributeName="width" from="0" to="380" dur="2.6s" begin="0.4s" fill="freeze"/></rect></clipPath>
+    <clipPath id="card-clip"><rect x="4" y="4" width="892" height="312" rx="14"/></clipPath>
+  </defs>
+
+  <rect x="4" y="4" width="892" height="312" rx="14" fill="url(#card)"/>
+  <rect x="4" y="4" width="892" height="312" rx="14" fill="url(#aura)"/>
+
+  <!-- character art, faded into the card -->
+  <g clip-path="url(#card-clip)"><g mask="url(#fade)">
+    <image href="{{IMG:hero|640}}" x="560" y="14" width="330" height="298" preserveAspectRatio="xMidYMax meet"/>
+  </g></g>
+
+  <rect x="4" y="4" width="892" height="312" rx="14" fill="none" stroke="url(#edge)" stroke-width="2" filter="url(#glow)">
+    <animate attributeName="stroke-opacity" values="0.55;1;0.55" dur="3.5s" repeatCount="indefinite"/>
+  </rect>
+  <circle cx="28" cy="26" r="5" fill="#ff5f56"/><circle cx="46" cy="26" r="5" fill="#ffbd2e"/><circle cx="64" cy="26" r="5" fill="#27c93f"/>
+  <g stroke="#FF6B00" stroke-width="2.5" fill="none" stroke-linecap="round">
+    <path d="M858 16 H880 V38"/><path d="M20 300 V284 M20 300 H38"/>
+  </g>
+
+  <g font-family="'Courier New', Consolas, monospace" font-size="15">
+    <g clip-path="url(#typeclip)"><text x="30" y="70" fill="#00D4FF">shinobi@[yourname]<tspan fill="#c9d1d9">:~$ </tspan><tspan fill="#FF6B00">summon --profile</tspan></text></g>
+    <rect x="30" y="56" width="8" height="17" fill="#FF6B00">
+      <animate attributeName="x" from="30" to="390" dur="2.6s" begin="0.4s" fill="freeze"/>
+      <animate attributeName="opacity" values="1;0;1" dur="1s" begin="3s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+
+  <g opacity="0" font-family="'Segoe UI', Verdana, Arial, sans-serif">
+    <animate attributeName="opacity" from="0" to="1" dur="0.7s" begin="3.2s" fill="freeze"/>
+    <text x="30" y="118" font-size="18" fill="#c9d1d9">Hi, I'm</text>
+    <text x="30" y="164" font-size="44" font-weight="800" fill="#FF6B00" filter="url(#glow)">Falguni Tilavat</text>
+    <text x="30" y="194" font-size="15" fill="#00D4FF" font-family="'Courier New', monospace">Python &amp; AI Specialist</text>
+    <text x="30" y="216" font-size="12.5" fill="#9aa7bd">Turning coffee into clean APIs, one commit at a time.</text>
+    <g font-size="11" font-weight="700" text-anchor="middle">
+      <rect x="30" y="238" width="112" height="30" rx="8" fill="#0d1428" stroke="#FF6B00"/><text x="86" y="257" fill="#FF6B00">BACKEND APIs</text>
+      <rect x="152" y="238" width="104" height="30" rx="8" fill="#0d1428" stroke="#FF6B00"/><text x="204" y="257" fill="#FF6B00">AUTOMATION</text>
+      <rect x="266" y="238" width="84" height="30" rx="8" fill="#0d1428" stroke="#FF6B00"/><text x="308" y="257" fill="#FF6B00">AI / LLM</text>
+      <rect x="360" y="238" width="124" height="30" rx="8" fill="#0a2a3a" stroke="#00D4FF"/>
+      <circle cx="376" cy="253" r="4" fill="#27c93f"><animate attributeName="opacity" values="1;0.2;1" dur="1.6s" repeatCount="indefinite"/></circle>
+      <text x="432" y="257" fill="#00D4FF">OPEN TO WORK</text>
+    </g>
+    <text x="30" y="296" font-size="12" fill="#6f7d99" font-family="'Courier New', monospace">ninja@leaf: "I don't watch anime. I code anime."</text>
+  </g>
+  <rect x="6" y="6" width="888" height="2" fill="#00D4FF" opacity="0.22"><animate attributeName="y" values="6;312;6" dur="7s" repeatCount="indefinite"/></rect>
+</svg>

@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 300" width="900" height="300" role="img" aria-label="Tools I fight with">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0a1022"/><stop offset="1" stop-color="#0f1b3a"/></linearGradient>
+    <linearGradient id="edge" x1="0" x2="1"><stop offset="0" stop-color="#FF6B00"/><stop offset="1" stop-color="#00D4FF"/></linearGradient>
+    <linearGradient id="beam" x1="0" x2="1"><stop offset="0" stop-color="#ffb066" stop-opacity="0.55"/><stop offset="1" stop-color="#ffb066" stop-opacity="0"/></linearGradient>
+    <linearGradient id="fadeG" x1="0" x2="1"><stop offset="0" stop-color="#fff"/><stop offset="0.8" stop-color="#fff"/><stop offset="1" stop-color="#000"/></linearGradient>
+    <mask id="fade" maskUnits="userSpaceOnUse" x="0" y="0" width="250" height="300"><rect width="250" height="300" fill="url(#fadeG)"/></mask>
+  </defs>
+  <rect x="2" y="2" width="896" height="296" rx="14" fill="url(#bg)" stroke="url(#edge)" stroke-width="1.5"/>
+  <g mask="url(#fade)"><image href="{{IMG:tools-art,hero|420}}" x="14" y="40" width="220" height="252" preserveAspectRatio="xMidYMax meet"/></g>
+  <polygon points="190,170 258,92 258,262" fill="url(#beam)"><animate attributeName="opacity" values="0.4;1;0.4" dur="3s" repeatCount="indefinite"/></polygon>
+  <g font-family="'Segoe UI', Verdana, Arial, sans-serif">
+    <text x="262" y="44" font-size="22" font-weight="800" fill="#e6edf3">Tools I fight with</text>
+    <text x="262" y="68" font-size="12" fill="#00D4FF" font-family="'Courier New', monospace">// jutsu arsenal</text>
+    <rect x="744" y="28" width="132" height="24" rx="12" fill="#0d1428" stroke="#FF6B00"/>
+    <text x="810" y="44" text-anchor="middle" font-size="11" font-weight="700" fill="#FF6B00">12 TECHNIQUES</text>
+    <g>
+      <rect x="262" y="96" width="144" height="50" rx="10" fill="#0d1428" stroke="#FF6B00" opacity="0.95">
+        <animate attributeName="stroke-opacity" values="0.45;1;0.45" dur="3.2s" begin="0.0s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="272" y="107" width="28" height="28" rx="7" fill="#FF6B00" fill-opacity="0.18"/>
+      <text x="286" y="126" text-anchor="middle" font-size="12" font-weight="800" fill="#ff9a4d">Py</text>
+      <text x="310" y="126" font-size="13" font-weight="600" fill="#e6edf3">Python</text>
+    </g>
+    <g>
+      <rect x="416" y="96" width="144" height="50" rx="10" fill="#0d1428" stroke="#00A8E8" opacity="0.95">
+        <animate attributeName="stroke-opacity" values="0.45;1;0.45" dur="3.2s" begin="0.25s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="426" y="107" width="28" height="28" rx="7" fill="#00A8E8" fill-opacity="0.18"/>
+      <text x="440" y="126" text-anchor="middle" font-size="12" font-weight="800" fill="#7be3ff">Fa</text>
+      <text x="464" y="126" font-size="13" font-weight="600" fill="#e6edf3">FastAPI</text>
+    </g>
+    <g>
+      <rect x="570" y="96" width="144" height="50" rx="10" fill="#0d1428" stroke="#FF6B00" opacity="0.95">
+        <animate attributeName="stroke-opacity" values="0.45;1;0.45" dur="3.2s" begin="0.5s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="580" y="107" width="28" height="28" rx="7" fill="#FF6B00" fill-opacity="0.18"/>
+      <text x="594" y="126" text-anchor="middle" font-size="12" font-weight="800" fill="#ff9a4d">Dj</text>
+      <text x="618" y="126" font-size="13" font-weight="600" fill="#e6edf3">Django</text>
+    </g>
+    <g>
+      <rect x="724" y="96" width="144" height="50" rx="10" fill="#0d1428" stroke="#00A8E8" opacity="0.95">
+        <animate attributeName="stroke-opacity" values="0.45;1;0.45" dur="3.2s" begin="0.75s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="734" y="107" width="28" height="28" rx="7" fill="#00A8E8" fill-opacity="0.18"/>
+      <text x="748" y="126" text-anchor="middle" font-size="12" font-weight="800" fill="#7be3ff">Sq</text>
+      <text x="772" y="126" font-size="13" font-weight="600" fill="#e6edf3">SQL</text>
+    </g>
+    <g>
+      <rect x="262" y="158" width="144" height="50" rx="10" fill="#0d1428" stroke="#00A8E8" opacity="0.95">
+        <animate attributeName="stroke-opacity" values="0.45;1;0.45" dur="3.2s" begin="1.0s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="272" y="169" width="28" height="28" rx="7" fill="#00A8E8" fill-opacity="0.18"/>
+      <text x="286" y="188" text-anchor="middle" font-size="12" font-weight="800" fill="#7be3ff">Gi</text>
+      <text x="310" y="188" font-size="13" font-weight="600" fill="#e6edf3">Git</text>
+    </g>
+    <g>
+      <rect x="416" y="158" width="144" height="50" rx="10" fill="#0d1428" stroke="#FF6B00" opacity="0.95">
+        <animate attributeName="stroke-opacity" values="0.45;1;0.45" dur="3.2s" begin="1.25s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="426" y="169" width="28" height="28" rx="7" fill="#FF6B00" fill-opacity="0.18"/>
+      <text x="440" y="188" text-anchor="middle" font-size="12" font-weight="800" fill="#ff9a4d">Do</text>
+      <text x="464" y="188" font-size="13" font-weight="600" fill="#e6edf3">Docker</text>
+    </g>
+    <g>
+      <rect x="570" y="158" width="144" height="50" rx="10" fill="#0d1428" stroke="#00A8E8" opacity="0.95">
+        <animate attributeName="stroke-opacity" values="0.45;1;0.45" dur="3.2s" begin="1.5s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="580" y="169" width="28" height="28" rx="7" fill="#00A8E8" fill-opacity="0.18"/>
+      <text x="594" y="188" text-anchor="middle" font-size="12" font-weight="800" fill="#7be3ff">Re</text>
+      <text x="618" y="188" font-size="13" font-weight="600" fill="#e6edf3">REST APIs</text>
+    </g>
+    <g>
+      <rect x="724" y="158" width="144" height="50" rx="10" fill="#0d1428" stroke="#FF6B00" opacity="0.95">
+        <animate attributeName="stroke-opacity" values="0.45;1;0.45" dur="3.2s" begin="1.75s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="734" y="169" width="28" height="28" rx="7" fill="#FF6B00" fill-opacity="0.18"/>
+      <text x="748" y="188" text-anchor="middle" font-size="12" font-weight="800" fill="#ff9a4d">Au</text>
+      <text x="772" y="188" font-size="13" font-weight="600" fill="#e6edf3">Automation</text>
+    </g>
+    <g>
+      <rect x="262" y="220" width="144" height="50" rx="10" fill="#0d1428" stroke="#FF6B00" opacity="0.95">
+        <animate attributeName="stroke-opacity" values="0.45;1;0.45" dur="3.2s" begin="2.0s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="272" y="231" width="28" height="28" rx="7" fill="#FF6B00" fill-opacity="0.18"/>
+      <text x="286" y="250" text-anchor="middle" font-size="12" font-weight="800" fill="#ff9a4d">Ag</text>
+      <text x="310" y="250" font-size="13" font-weight="600" fill="#e6edf3">AI agents</text>
+    </g>
+    <g>
+      <rect x="416" y="220" width="144" height="50" rx="10" fill="#0d1428" stroke="#00A8E8" opacity="0.95">
+        <animate attributeName="stroke-opacity" values="0.45;1;0.45" dur="3.2s" begin="2.25s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="426" y="231" width="28" height="28" rx="7" fill="#00A8E8" fill-opacity="0.18"/>
+      <text x="440" y="250" text-anchor="middle" font-size="12" font-weight="800" fill="#7be3ff">LL</text>
+      <text x="464" y="250" font-size="13" font-weight="600" fill="#e6edf3">LLM APIs</text>
+    </g>
+    <g>
+      <rect x="570" y="220" width="144" height="50" rx="10" fill="#0d1428" stroke="#FF6B00" opacity="0.95">
+        <animate attributeName="stroke-opacity" values="0.45;1;0.45" dur="3.2s" begin="2.5s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="580" y="231" width="28" height="28" rx="7" fill="#FF6B00" fill-opacity="0.18"/>
+      <text x="594" y="250" text-anchor="middle" font-size="12" font-weight="800" fill="#ff9a4d">Cl</text>
+      <text x="618" y="250" font-size="13" font-weight="600" fill="#e6edf3">Claude</text>
+    </g>
+    <g>
+      <rect x="724" y="220" width="144" height="50" rx="10" fill="#0d1428" stroke="#00A8E8" opacity="0.95">
+        <animate attributeName="stroke-opacity" values="0.45;1;0.45" dur="3.2s" begin="2.75s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="734" y="231" width="28" height="28" rx="7" fill="#00A8E8" fill-opacity="0.18"/>
+      <text x="748" y="250" text-anchor="middle" font-size="12" font-weight="800" fill="#7be3ff">GH</text>
+      <text x="772" y="250" font-size="13" font-weight="600" fill="#e6edf3">GitHub</text>
+    </g>
+  </g>
+</svg>

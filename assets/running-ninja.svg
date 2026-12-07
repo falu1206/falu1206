@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 110" width="900" height="110" role="img" aria-label="Chibi ninja running">
+  <defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#FF6B00" stop-opacity="0"/><stop offset="0.5" stop-color="#FF6B00"/><stop offset="1" stop-color="#00D4FF" stop-opacity="0"/></linearGradient></defs>
+  <rect x="0" y="100" width="900" height="2" fill="url(#g)"/>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="-60 2;940 2" dur="9s" repeatCount="indefinite"/>
+    <g transform="translate(30 0) scale(0.7)">
+      <animateTransform attributeName="transform" type="translate" values="30 0;30 -3;30 0" dur="0.4s" repeatCount="indefinite" additive="sum"/>
+      <ellipse cx="0" cy="108" rx="22" ry="4" fill="#000" opacity="0.4"/>
+      <g><rect x="-5" y="90" width="9" height="16" rx="3" fill="#ff7a1a"/><animateTransform attributeName="transform" type="rotate" values="28 0 90;-28 0 90;28 0 90" dur="0.5s" repeatCount="indefinite"/></g>
+      <g><rect x="-5" y="90" width="9" height="16" rx="3" fill="#e86a10"/><animateTransform attributeName="transform" type="rotate" values="-28 0 90;28 0 90;-28 0 90" dur="0.5s" repeatCount="indefinite"/></g>
+      <rect x="-24" y="64" width="9" height="22" rx="4" fill="#ff7a1a" transform="rotate(50 -20 66)"/><rect x="15" y="64" width="9" height="22" rx="4" fill="#ff7a1a" transform="rotate(50 19 66)"/>
+      <rect x="-16" y="62" width="32" height="32" rx="9" fill="#ff7a1a"/><path d="M-16 66 H16 V72 H-16Z" fill="#14161f" opacity="0.85"/>
+      <circle cx="0" cy="40" r="24" fill="#ffe2c4"/>
+      <polygon points="-27,36 -26,10 -15,22 -9,0 0,18 9,0 15,22 26,10 27,36 15,24 0,28 -15,24" fill="#FFD93B"/>
+      <rect x="-25" y="27" width="50" height="9" rx="2" fill="#1f3a93"/><rect x="-9" y="27" width="18" height="9" rx="2" fill="#c0c7d1"/>
+      <ellipse cx="-8" cy="45" rx="2.6" ry="3.2" fill="#14161f"/><ellipse cx="8" cy="45" rx="2.6" ry="3.2" fill="#14161f"/>
+      <path d="M-7 54 Q0 60 7 54" stroke="#b5654a" stroke-width="1.8" fill="none" stroke-linecap="round"/>
+      <rect x="-60" y="70" width="30" height="3" rx="1.5" fill="#00D4FF" opacity="0.5"/><rect x="-75" y="80" width="40" height="3" rx="1.5" fill="#FF6B00" opacity="0.5"/>
+    </g>
+  </g>
+</svg>
